@@ -177,3 +177,16 @@ A single instance holds HTTP sessions in memory. Horizontal scaling would requir
 
 See [the test checklist and troubleshooting guide](docs/TESTING.md) and [portfolio descriptions and interview Q&A](docs/PORTFOLIO.md).
 
+
+### Dashboard
+<img width="1897" height="866" alt="image" src="https://github.com/user-attachments/assets/8ef7f4d8-42b3-46f2-98b3-6a59c44200f7" />
+
+## Application Screenshots
+<img width="1896" height="862" alt="Screenshot 2026-12-04 220324" src="https://github.com/user-attachments/assets/37b84df7-38e9-4562-b119-8ca1b17b3a77" />
+<img width="1621" height="850" alt="image" src="https://github.com/user-attachments/assets/09600ba0-846b-47ff-b888-4519e00aa083" />
+<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/eeb78ddd-13d7-47cd-9d56-8c0cc85894d5" />
+
+
+
+
+
